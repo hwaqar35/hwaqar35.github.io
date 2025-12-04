@@ -1,11 +1,11 @@
-#Hello
+# Hello
 
 This is my home page! My name is Haroon Waqar and I am a student at [Cal State Fullerton](hhtp://www.fullerton.edu/).
 My major is Computer Science.
 
 ## Computer Science Projects
 
-My GitHub page is http://github.com/hwaqar7
+My GitHub page is http://github.com/hwaqar35
 
 ## CPSC 120 - Favorite Labs
 
@@ -19,4 +19,4 @@ My GitHub page is http://github.com/hwaqar7
 
 * **Lab5 - Rectangle Area Calculator**
 
-    Lab 5 stood out to me because the problem was simple , but it made me focus on correctness and good habits. habits. I liked how it reinforced the idea even a basic area formula can be turned intoa reliable tool when written carefully in code. In this lab how use varibales to store dimensions, perform calculation using user input, and double check that my program handles different kinds of values. It also helped me practice thinking step by step, from input to processing to output, which is a key pattern in programming.
+    Lab 5 stood out to me because the problem was simple, but it made me focus on correctness and good habits. I liked how it reinforced the idea even a basic area formula can be turned intoa reliable tool when written carefully in code. In this lab, I learned how to use varibales to store dimensions, perform calculation using user input, and double check that my program handles different kinds of values. It also helped me practice thinking step by step, from input to processing to output, which is a key pattern in programming.
